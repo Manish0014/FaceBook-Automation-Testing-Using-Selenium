@@ -1,0 +1,28 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Facebook Automation Suite">
+
+    <test name="Facebook Testing Modules">
+
+        <classes>
+
+            <class name="com.facebook.testing.FacebookLoginTest"/>
+
+            <class name="com.facebook.testing.FacebookHomePageTest"/>
+
+            <class name="com.facebook.testing.FacebookLikeCommentTest"/>
+
+            <class name="com.facebook.testing.FacebookPostTest"/>
+
+            <class name="com.facebook.testing.FacebookProfileTest"/>
+
+            <class name="com.facebook.testing.FacebookLogoutTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
+

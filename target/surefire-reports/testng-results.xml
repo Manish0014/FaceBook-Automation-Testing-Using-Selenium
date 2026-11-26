@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="25" passed="25" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-04T11:36:13 IST" name="Facebook Testing Suite" finished-at="2026-11-04T11:37:12 IST" duration-ms="58491">
+    <groups>
+    </groups>
+    <test started-at="2026-11-04T11:36:13 IST" name="Facebook All Modules" finished-at="2026-11-04T11:37:12 IST" duration-ms="58491">
+      <class name="com.facebook.testing.FacebookLikeCommentTest">
+        <test-method signature="verifyAuthenticatedFeed()[pri:0, instance:com.facebook.testing.FacebookLikeCommentTest@564fabc8]" started-at="2026-11-04T11:36:13 IST" name="verifyAuthenticatedFeed" finished-at="2026-11-04T11:36:13 IST" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAuthenticatedFeed -->
+        <test-method signature="verifyCommentButton()[pri:0, instance:com.facebook.testing.FacebookLikeCommentTest@564fabc8]" started-at="2026-11-04T11:36:13 IST" name="verifyCommentButton" finished-at="2026-11-04T11:36:14 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCommentButton -->
+        <test-method signature="verifyCommentInput()[pri:0, instance:com.facebook.testing.FacebookLikeCommentTest@564fabc8]" started-at="2026-11-04T11:36:14 IST" name="verifyCommentInput" finished-at="2026-11-04T11:36:18 IST" duration-ms="3952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCommentInput -->
+        <test-method signature="verifyFacebookOpens()[pri:0, instance:com.facebook.testing.FacebookLikeCommentTest@564fabc8]" started-at="2026-11-04T11:36:18 IST" name="verifyFacebookOpens" finished-at="2026-11-04T11:36:18 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFacebookOpens -->
+        <test-method signature="verifyLikeButton()[pri:0, instance:com.facebook.testing.FacebookLikeCommentTest@564fabc8]" started-at="2026-11-04T11:36:18 IST" name="verifyLikeButton" finished-at="2026-11-04T11:36:18 IST" duration-ms="92" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLikeButton -->
+        <test-method signature="verifyPageTitle()[pri:0, instance:com.facebook.testing.FacebookLikeCommentTest@564fabc8]" started-at="2026-11-04T11:36:18 IST" name="verifyPageTitle" finished-at="2026-11-04T11:36:18 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+      </class> <!-- com.facebook.testing.FacebookLikeCommentTest -->
+      <class name="com.facebook.testing.FacebookLoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.facebook.testing.FacebookLoginTest@399f45b1]" started-at="2026-11-04T11:35:51 IST" name="setUp" finished-at="2026-11-04T11:36:13 IST" duration-ms="22164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyFacebookLogin()[pri:0, instance:com.facebook.testing.FacebookLoginTest@399f45b1]" started-at="2026-11-04T11:36:13 IST" name="verifyFacebookLogin" finished-at="2026-11-04T11:36:13 IST" duration-ms="55" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFacebookLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.facebook.testing.FacebookLoginTest@399f45b1]" started-at="2026-11-04T11:37:12 IST" name="tearDown" finished-at="2026-11-04T11:37:13 IST" duration-ms="1011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.facebook.testing.FacebookLoginTest -->
+      <class name="com.facebook.testing.FacebookHomePageTest">
+        <test-method signature="verifyLoggedIn()[pri:0, instance:com.facebook.testing.FacebookHomePageTest@36bc55de]" started-at="2026-11-04T11:36:13 IST" name="verifyLoggedIn" finished-at="2026-11-04T11:36:13 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoggedIn -->
+        <test-method signature="verifyFacebookUrl()[pri:0, instance:com.facebook.testing.FacebookHomePageTest@36bc55de]" started-at="2026-11-04T11:36:13 IST" name="verifyFacebookUrl" finished-at="2026-11-04T11:36:13 IST" depends-on-methods="com.facebook.testing.FacebookHomePageTest.verifyLoggedIn" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFacebookUrl -->
+        <test-method signature="verifyNewsFeed()[pri:0, instance:com.facebook.testing.FacebookHomePageTest@36bc55de]" started-at="2026-11-04T11:36:13 IST" name="verifyNewsFeed" finished-at="2026-11-04T11:36:13 IST" depends-on-methods="com.facebook.testing.FacebookHomePageTest.verifyLoggedIn" duration-ms="50" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNewsFeed -->
+        <test-method signature="verifyPageTitle()[pri:0, instance:com.facebook.testing.FacebookHomePageTest@36bc55de]" started-at="2026-11-04T11:36:13 IST" name="verifyPageTitle" finished-at="2026-11-04T11:36:13 IST" depends-on-methods="com.facebook.testing.FacebookHomePageTest.verifyLoggedIn" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+      </class> <!-- com.facebook.testing.FacebookHomePageTest -->
+      <class name="com.facebook.testing.FacebookProfileTest">
+        <test-method signature="navigateToProfileUrl()[pri:0, instance:com.facebook.testing.FacebookProfileTest@49ec71f8]" started-at="2026-11-04T11:36:48 IST" name="navigateToProfileUrl" finished-at="2026-11-04T11:36:52 IST" duration-ms="3644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToProfileUrl -->
+        <test-method signature="verifyFacebookDomain()[pri:0, instance:com.facebook.testing.FacebookProfileTest@49ec71f8]" started-at="2026-11-04T11:36:52 IST" name="verifyFacebookDomain" finished-at="2026-11-04T11:36:52 IST" duration-ms="122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFacebookDomain -->
+        <test-method signature="verifyFacebookOpens()[pri:0, instance:com.facebook.testing.FacebookProfileTest@49ec71f8]" started-at="2026-11-04T11:36:52 IST" name="verifyFacebookOpens" finished-at="2026-11-04T11:36:52 IST" duration-ms="67" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFacebookOpens -->
+        <test-method signature="verifyPageTitle()[pri:0, instance:com.facebook.testing.FacebookProfileTest@49ec71f8]" started-at="2026-11-04T11:36:52 IST" name="verifyPageTitle" finished-at="2026-11-04T11:36:52 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method signature="verifyProfileContent()[pri:0, instance:com.facebook.testing.FacebookProfileTest@49ec71f8]" started-at="2026-11-04T11:36:52 IST" name="verifyProfileContent" finished-at="2026-11-04T11:36:57 IST" duration-ms="5139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProfileContent -->
+        <test-method signature="verifyProfilePageNotBlank()[pri:0, instance:com.facebook.testing.FacebookProfileTest@49ec71f8]" started-at="2026-11-04T11:36:57 IST" name="verifyProfilePageNotBlank" finished-at="2026-11-04T11:37:01 IST" duration-ms="4047" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProfilePageNotBlank -->
+        <test-method signature="verifyProfileUrl()[pri:0, instance:com.facebook.testing.FacebookProfileTest@49ec71f8]" started-at="2026-11-04T11:37:01 IST" name="verifyProfileUrl" finished-at="2026-11-04T11:37:04 IST" duration-ms="2730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProfileUrl -->
+      </class> <!-- com.facebook.testing.FacebookProfileTest -->
+      <class name="com.facebook.testing.FacebookLogoutTest">
+        <test-method signature="testFacebookLogout()[pri:0, instance:com.facebook.testing.FacebookLogoutTest@1d2adfbe]" started-at="2026-11-04T11:37:04 IST" name="testFacebookLogout" finished-at="2026-11-04T11:37:12 IST" duration-ms="7743" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFacebookLogout -->
+      </class> <!-- com.facebook.testing.FacebookLogoutTest -->
+      <class name="com.facebook.testing.FacebookPostTest">
+        <test-method signature="debugEditableElements()[pri:0, instance:com.facebook.testing.FacebookPostTest@16d04d3d]" started-at="2026-11-04T11:36:18 IST" name="debugEditableElements" finished-at="2026-11-04T11:36:45 IST" duration-ms="27124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- debugEditableElements -->
+        <test-method signature="verifyFacebookOpens()[pri:0, instance:com.facebook.testing.FacebookPostTest@16d04d3d]" started-at="2026-11-04T11:36:45 IST" name="verifyFacebookOpens" finished-at="2026-11-04T11:36:45 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFacebookOpens -->
+        <test-method signature="verifyHomeNavigation()[pri:0, instance:com.facebook.testing.FacebookPostTest@16d04d3d]" started-at="2026-11-04T11:36:45 IST" name="verifyHomeNavigation" finished-at="2026-11-04T11:36:48 IST" duration-ms="2893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomeNavigation -->
+        <test-method signature="verifyPageTitle()[pri:0, instance:com.facebook.testing.FacebookPostTest@16d04d3d]" started-at="2026-11-04T11:36:48 IST" name="verifyPageTitle" finished-at="2026-11-04T11:36:48 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method signature="verifyPostComposerOpens()[pri:0, instance:com.facebook.testing.FacebookPostTest@16d04d3d]" started-at="2026-11-04T11:36:48 IST" name="verifyPostComposerOpens" finished-at="2026-11-04T11:36:48 IST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPostComposerOpens -->
+        <test-method signature="verifyPostInput()[pri:0, instance:com.facebook.testing.FacebookPostTest@16d04d3d]" started-at="2026-11-04T11:36:48 IST" name="verifyPostInput" finished-at="2026-11-04T11:36:48 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPostInput -->
+      </class> <!-- com.facebook.testing.FacebookPostTest -->
+    </test> <!-- Facebook All Modules -->
+  </suite> <!-- Facebook Testing Suite -->
+</testng-results>

@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Facebook_Testing_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Facebook Testing Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Facebook_Testing_Suite" class="navigator-link ">
+                    <span>C:\Users\DELL\OneDrive\Desktop\New folder (4) - Copy\FacebookSeleniumTesting\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Facebook_Testing_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Facebook_Testing_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Facebook_Testing_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Facebook_Testing_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Facebook_Testing_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Facebook_Testing_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">25 methods,   25 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Facebook_Testing_Suite" class="hide-methods passed suite-Facebook_Testing_Suite"> (hide)</a> <!-- hide-methods passed suite-Facebook_Testing_Suite -->
+                      <a href="#" panel-name="suite-Facebook_Testing_Suite" class="show-methods passed suite-Facebook_Testing_Suite"> (show)</a> <!-- show-methods passed suite-Facebook_Testing_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Facebook_Testing_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookPostTest" class="method navigator-link" hash-for-method="debugEditableElements">debugEditableElements</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookProfileTest" class="method navigator-link" hash-for-method="navigateToProfileUrl">navigateToProfileUrl</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookLogoutTest" class="method navigator-link" hash-for-method="testFacebookLogout">testFacebookLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookLikeCommentTest" class="method navigator-link" hash-for-method="verifyAuthenticatedFeed">verifyAuthenticatedFeed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookLikeCommentTest" class="method navigator-link" hash-for-method="verifyCommentButton">verifyCommentButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookLikeCommentTest" class="method navigator-link" hash-for-method="verifyCommentInput">verifyCommentInput</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookProfileTest" class="method navigator-link" hash-for-method="verifyFacebookDomain">verifyFacebookDomain</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookLoginTest" class="method navigator-link" hash-for-method="verifyFacebookLogin">verifyFacebookLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookProfileTest" class="method navigator-link" hash-for-method="verifyFacebookOpens">verifyFacebookOpens</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookLikeCommentTest" class="method navigator-link" hash-for-method="verifyFacebookOpens">verifyFacebookOpens</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookPostTest" class="method navigator-link" hash-for-method="verifyFacebookOpens">verifyFacebookOpens</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookHomePageTest" class="method navigator-link" hash-for-method="verifyFacebookUrl">verifyFacebookUrl</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookPostTest" class="method navigator-link" hash-for-method="verifyHomeNavigation">verifyHomeNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookLikeCommentTest" class="method navigator-link" hash-for-method="verifyLikeButton">verifyLikeButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookHomePageTest" class="method navigator-link" hash-for-method="verifyLoggedIn">verifyLoggedIn</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookHomePageTest" class="method navigator-link" hash-for-method="verifyNewsFeed">verifyNewsFeed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookProfileTest" class="method navigator-link" hash-for-method="verifyPageTitle">verifyPageTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookHomePageTest" class="method navigator-link" hash-for-method="verifyPageTitle">verifyPageTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookLikeCommentTest" class="method navigator-link" hash-for-method="verifyPageTitle">verifyPageTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookPostTest" class="method navigator-link" hash-for-method="verifyPageTitle">verifyPageTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookPostTest" class="method navigator-link" hash-for-method="verifyPostComposerOpens">verifyPostComposerOpens</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookPostTest" class="method navigator-link" hash-for-method="verifyPostInput">verifyPostInput</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookProfileTest" class="method navigator-link" hash-for-method="verifyProfileContent">verifyProfileContent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookProfileTest" class="method navigator-link" hash-for-method="verifyProfilePageNotBlank">verifyProfilePageNotBlank</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Facebook_Testing_Suite" title="com.facebook.testing.FacebookProfileTest" class="method navigator-link" hash-for-method="verifyProfileUrl">verifyProfileUrl</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Facebook_Testing_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Facebook_Testing_Suite" class="panel Facebook_Testing_Suite">
+          <div class="suite-Facebook_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.facebook.testing.FacebookProfileTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="navigateToProfileUrl">
+                  </a> <!-- navigateToProfileUrl -->
+                  <span class="method-name">navigateToProfileUrl</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFacebookDomain">
+                  </a> <!-- verifyFacebookDomain -->
+                  <span class="method-name">verifyFacebookDomain</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFacebookOpens">
+                  </a> <!-- verifyFacebookOpens -->
+                  <span class="method-name">verifyFacebookOpens</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPageTitle">
+                  </a> <!-- verifyPageTitle -->
+                  <span class="method-name">verifyPageTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProfileContent">
+                  </a> <!-- verifyProfileContent -->
+                  <span class="method-name">verifyProfileContent</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProfilePageNotBlank">
+                  </a> <!-- verifyProfilePageNotBlank -->
+                  <span class="method-name">verifyProfilePageNotBlank</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProfileUrl">
+                  </a> <!-- verifyProfileUrl -->
+                  <span class="method-name">verifyProfileUrl</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Facebook_Testing_Suite-class-passed -->
+          <div class="suite-Facebook_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.facebook.testing.FacebookLikeCommentTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAuthenticatedFeed">
+                  </a> <!-- verifyAuthenticatedFeed -->
+                  <span class="method-name">verifyAuthenticatedFeed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCommentButton">
+                  </a> <!-- verifyCommentButton -->
+                  <span class="method-name">verifyCommentButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCommentInput">
+                  </a> <!-- verifyCommentInput -->
+                  <span class="method-name">verifyCommentInput</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFacebookOpens">
+                  </a> <!-- verifyFacebookOpens -->
+                  <span class="method-name">verifyFacebookOpens</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLikeButton">
+                  </a> <!-- verifyLikeButton -->
+                  <span class="method-name">verifyLikeButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPageTitle">
+                  </a> <!-- verifyPageTitle -->
+                  <span class="method-name">verifyPageTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Facebook_Testing_Suite-class-passed -->
+          <div class="suite-Facebook_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.facebook.testing.FacebookPostTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="debugEditableElements">
+                  </a> <!-- debugEditableElements -->
+                  <span class="method-name">debugEditableElements</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFacebookOpens">
+                  </a> <!-- verifyFacebookOpens -->
+                  <span class="method-name">verifyFacebookOpens</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomeNavigation">
+                  </a> <!-- verifyHomeNavigation -->
+                  <span class="method-name">verifyHomeNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPageTitle">
+                  </a> <!-- verifyPageTitle -->
+                  <span class="method-name">verifyPageTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPostComposerOpens">
+                  </a> <!-- verifyPostComposerOpens -->
+                  <span class="method-name">verifyPostComposerOpens</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPostInput">
+                  </a> <!-- verifyPostInput -->
+                  <span class="method-name">verifyPostInput</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Facebook_Testing_Suite-class-passed -->
+          <div class="suite-Facebook_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.facebook.testing.FacebookLogoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testFacebookLogout">
+                  </a> <!-- testFacebookLogout -->
+                  <span class="method-name">testFacebookLogout</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Facebook_Testing_Suite-class-passed -->
+          <div class="suite-Facebook_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.facebook.testing.FacebookLoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFacebookLogin">
+                  </a> <!-- verifyFacebookLogin -->
+                  <span class="method-name">verifyFacebookLogin</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Facebook_Testing_Suite-class-passed -->
+          <div class="suite-Facebook_Testing_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.facebook.testing.FacebookHomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFacebookUrl">
+                  </a> <!-- verifyFacebookUrl -->
+                  <span class="method-name">verifyFacebookUrl</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoggedIn">
+                  </a> <!-- verifyLoggedIn -->
+                  <span class="method-name">verifyLoggedIn</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNewsFeed">
+                  </a> <!-- verifyNewsFeed -->
+                  <span class="method-name">verifyNewsFeed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPageTitle">
+                  </a> <!-- verifyPageTitle -->
+                  <span class="method-name">verifyPageTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Facebook_Testing_Suite-class-passed -->
+        </div> <!-- panel Facebook_Testing_Suite -->
+        <div panel-name="test-xml-Facebook_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\DELL\OneDrive\Desktop\New folder (4) - Copy\FacebookSeleniumTesting\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Facebook Testing Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Facebook All Modules&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.facebook.testing.FacebookLoginTest&quot;/&gt;
+      &lt;class name=&quot;com.facebook.testing.FacebookHomePageTest&quot;/&gt;
+      &lt;class name=&quot;com.facebook.testing.FacebookLikeCommentTest&quot;/&gt;
+      &lt;class name=&quot;com.facebook.testing.FacebookPostTest&quot;/&gt;
+      &lt;class name=&quot;com.facebook.testing.FacebookProfileTest&quot;/&gt;
+      &lt;class name=&quot;com.facebook.testing.FacebookLogoutTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Facebook All Modules --&gt;
+&lt;/suite&gt; &lt;!-- Facebook Testing Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Facebook_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Facebook Testing Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Facebook All Modules (6 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Facebook_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Facebook Testing Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Facebook_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Facebook Testing Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Facebook_Testing_Suite');
+function tableData_Facebook_Testing_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(25);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'debugEditableElements')
+data.setCell(0, 2, 'com.facebook.testing.FacebookPostTest')
+data.setCell(0, 3, 27124);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testFacebookLogout')
+data.setCell(1, 2, 'com.facebook.testing.FacebookLogoutTest')
+data.setCell(1, 3, 7743);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyProfileContent')
+data.setCell(2, 2, 'com.facebook.testing.FacebookProfileTest')
+data.setCell(2, 3, 5139);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyProfilePageNotBlank')
+data.setCell(3, 2, 'com.facebook.testing.FacebookProfileTest')
+data.setCell(3, 3, 4047);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyCommentInput')
+data.setCell(4, 2, 'com.facebook.testing.FacebookLikeCommentTest')
+data.setCell(4, 3, 3952);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'navigateToProfileUrl')
+data.setCell(5, 2, 'com.facebook.testing.FacebookProfileTest')
+data.setCell(5, 3, 3644);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyHomeNavigation')
+data.setCell(6, 2, 'com.facebook.testing.FacebookPostTest')
+data.setCell(6, 3, 2893);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyProfileUrl')
+data.setCell(7, 2, 'com.facebook.testing.FacebookProfileTest')
+data.setCell(7, 3, 2730);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyFacebookDomain')
+data.setCell(8, 2, 'com.facebook.testing.FacebookProfileTest')
+data.setCell(8, 3, 122);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyPageTitle')
+data.setCell(9, 2, 'com.facebook.testing.FacebookPostTest')
+data.setCell(9, 3, 119);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyLikeButton')
+data.setCell(10, 2, 'com.facebook.testing.FacebookLikeCommentTest')
+data.setCell(10, 3, 92);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyPostInput')
+data.setCell(11, 2, 'com.facebook.testing.FacebookPostTest')
+data.setCell(11, 3, 87);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifyCommentButton')
+data.setCell(12, 2, 'com.facebook.testing.FacebookLikeCommentTest')
+data.setCell(12, 3, 87);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyLoggedIn')
+data.setCell(13, 2, 'com.facebook.testing.FacebookHomePageTest')
+data.setCell(13, 3, 83);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyAuthenticatedFeed')
+data.setCell(14, 2, 'com.facebook.testing.FacebookLikeCommentTest')
+data.setCell(14, 3, 78);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyFacebookOpens')
+data.setCell(15, 2, 'com.facebook.testing.FacebookProfileTest')
+data.setCell(15, 3, 67);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyPostComposerOpens')
+data.setCell(16, 2, 'com.facebook.testing.FacebookPostTest')
+data.setCell(16, 3, 65);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'verifyFacebookLogin')
+data.setCell(17, 2, 'com.facebook.testing.FacebookLoginTest')
+data.setCell(17, 3, 55);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'verifyNewsFeed')
+data.setCell(18, 2, 'com.facebook.testing.FacebookHomePageTest')
+data.setCell(18, 3, 50);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyPageTitle')
+data.setCell(19, 2, 'com.facebook.testing.FacebookProfileTest')
+data.setCell(19, 3, 34);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'verifyPageTitle')
+data.setCell(20, 2, 'com.facebook.testing.FacebookLikeCommentTest')
+data.setCell(20, 3, 29);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'verifyPageTitle')
+data.setCell(21, 2, 'com.facebook.testing.FacebookHomePageTest')
+data.setCell(21, 3, 28);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'verifyFacebookOpens')
+data.setCell(22, 2, 'com.facebook.testing.FacebookPostTest')
+data.setCell(22, 3, 19);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'verifyFacebookOpens')
+data.setCell(23, 2, 'com.facebook.testing.FacebookLikeCommentTest')
+data.setCell(23, 3, 15);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'verifyFacebookUrl')
+data.setCell(24, 2, 'com.facebook.testing.FacebookHomePageTest')
+data.setCell(24, 3, 15);
+window.suiteTableData['Facebook_Testing_Suite']= { tableData: data, tableDiv: 'times-div-Facebook_Testing_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 58 seconds</span>
+              <div id="times-div-Facebook_Testing_Suite">
+              </div> <!-- times-div-Facebook_Testing_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Facebook_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Facebook Testing Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Facebook_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">10 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.facebook.testing.FacebookProfileTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.facebook.testing.FacebookLikeCommentTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.facebook.testing.FacebookLogoutTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.facebook.testing.FacebookPostTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.facebook.testing.FacebookHomePageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Facebook_Testing_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.facebook.testing.FacebookLoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="test-method">
+                <span class="method-name">verifyFacebookLogin</span>
+                <span class="method-start">22254 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.facebook.testing.FacebookHomePageTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyLoggedIn</span>
+                <span class="method-start">22322 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyFacebookUrl</span>
+                <span class="method-start">22418 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyNewsFeed</span>
+                <span class="method-start">22435 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPageTitle</span>
+                <span class="method-start">22495 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.facebook.testing.FacebookLikeCommentTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyAuthenticatedFeed</span>
+                <span class="method-start">22531 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyCommentButton</span>
+                <span class="method-start">22611 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyCommentInput</span>
+                <span class="method-start">22700 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyFacebookOpens</span>
+                <span class="method-start">26654 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyLikeButton</span>
+                <span class="method-start">26670 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPageTitle</span>
+                <span class="method-start">26764 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.facebook.testing.FacebookPostTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">debugEditableElements</span>
+                <span class="method-start">26804 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyFacebookOpens</span>
+                <span class="method-start">53931 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyHomeNavigation</span>
+                <span class="method-start">53952 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPageTitle</span>
+                <span class="method-start">56846 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPostComposerOpens</span>
+                <span class="method-start">56966 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPostInput</span>
+                <span class="method-start">57032 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.facebook.testing.FacebookProfileTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">navigateToProfileUrl</span>
+                <span class="method-start">57121 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyFacebookDomain</span>
+                <span class="method-start">60767 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyFacebookOpens</span>
+                <span class="method-start">60890 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPageTitle</span>
+                <span class="method-start">60958 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyProfileContent</span>
+                <span class="method-start">60993 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyProfilePageNotBlank</span>
+                <span class="method-start">66133 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyProfileUrl</span>
+                <span class="method-start">70181 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.facebook.testing.FacebookLogoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testFacebookLogout</span>
+                <span class="method-start">72913 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.facebook.testing.FacebookLoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">80743 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

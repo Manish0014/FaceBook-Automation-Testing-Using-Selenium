@@ -1,0 +1,7 @@
+com\facebook\testing\FacebookLoginTest.class
+com\facebook\testing\FacebookProfileTest.class
+com\facebook\testing\FacebookHomePageTest.class
+com\facebook\testing\FacebookLogoutTest.class
+com\facebook\testing\BaseTest.class
+com\facebook\testing\FacebookLikeCommentTest.class
+com\facebook\testing\FacebookPostTest.class
